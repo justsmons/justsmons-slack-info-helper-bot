@@ -5,3 +5,5 @@ this is justsmons' submission to hackclub advent day 4! this is a slack helper b
 2. sends polo when sb sends marco
 3. /gitlink to get my github link
 this is hosted using hackclub nest
+
+https://hackclub.enterprise.slack.com/archives/C0CTWKXPJUW
